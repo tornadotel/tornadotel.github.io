@@ -1,7 +1,9 @@
 <html>
 	<head>
 		<title>tornado.tel</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
 		<style>
+         *, *::before, *::after { box-sizing: border-box; }
          :root {
             --bg: #EFE2D8;
             --tornado: #C98B8B;
@@ -11,6 +13,8 @@
 
          body {
             background-color: var(--bg);
+            margin: 0;
+            overflow-wrap: anywhere;
          }
          pre {
             text-align: center;
@@ -23,13 +27,14 @@
          }
          h1 {
             color: var(--text);
-            font-size: 6vh;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
+            font-size: clamp(1.75rem, 5vw, 3.5rem);
+            line-height: 1.1;
+            margin-top: 0;
          }
 
          p {
             color: var(--tornado);
-            font-size: 3vh;
+            font-size: clamp(1rem, 1.6vw, 1.35rem);
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
          }
 
@@ -39,32 +44,37 @@
 
          .container {
             display: flex;
-            height:100%;
-            align-items: flex-start;
             align-items: center;
-            line-height: 1vh;
+            gap: 2rem;
+            min-height: 100dvh;
+            padding: 1.5rem;
+         }
+
+         .tornado {
+            line-height: 1.15;
+            margin: 0;
          }
 
          .content {
             flex: 1;
             text-align: left;
          }
-      
+         
          @media (max-width: 700px) {
             .container {
                flex-direction: column;
                align-items: center;
-            }     
-            pre {
-               font-size: 1.5vh;
-               line-height: 1vh;
+            }
+            .tornado {
+               font-size: calc(90vw / (72 * 0.6));
             }
          }
+
 		</style>
 	</head>
 	<body>
       <div class="container">
-         <pre>
+         <pre class="tornado">
 			                       .          .         .        .
             _.-~~-._       _.-~~~~~~-._         _.-~~-._
        _.-~~        ~~---~~            ~~---~~~~        ~~--._
