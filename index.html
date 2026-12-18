@@ -2,31 +2,35 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2e323d">
   <title>tornado.tel</title>
   <style>
     body {
       margin: 0;
       min-height: 100vh;
+      min-height: 100svh;
       padding: 2.5rem;
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      background: linear-gradient(170deg, #2e323d, #6b6863 45%, #d4bd7c);
+      background-color: #d4bd7c;
+      background-image: linear-gradient(170deg, #2e323d, #6b6863 45%, #d4bd7c);
+      background-repeat: no-repeat;
       color: #1f2128;
       font-family: "Iowan Old Style", "Palatino Linotype", Palatino, P052, Georgia, serif;
     }
 
     pre {
-      position: absolute;
-      top: 2vmin;
+      position: fixed;
+      top: 3svh;
       right: 4vw;
       z-index: -1;
       margin: 0;
       color: #1f2128;
-      opacity: 0.3;
-      font-size: 3.2vmin;
+      opacity: 0.45;
+      font-size: 3svh;
       line-height: 1.1;
     }
 
@@ -41,6 +45,15 @@
       margin: 1rem 0 0;
       font-size: 1.25rem;
       color: #4a3d2a;
+    }
+
+    @media (orientation: portrait) {
+      pre {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 2.5svh;
+      }
     }
   </style>
 </head>
