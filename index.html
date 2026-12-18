@@ -1,149 +1,80 @@
-<html>
-	<head>
-		<title>tornado.tel</title>
-      <meta name="viewport" content="width=device-width, initial-scale=1">
-		<style>
-         *, *::before, *::after { box-sizing: border-box; }
-         :root {
-            --bg: #EFE2D8;
-            --tornado: #C98B8B;
-            --wind: #7A3E48;
-            --text: #3B2E2F;
-         }   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tornado.tel</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 2.5rem;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background: linear-gradient(170deg, #2e323d, #6b6863 45%, #d4bd7c);
+      color: #1f2128;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, P052, Georgia, serif;
+    }
 
-         body {
-            background-color: var(--bg);
-            margin: 0;
-            overflow-wrap: anywhere;
-         }
-         pre {
-            text-align: center;
-            color: var(--tornado);
-            font-weight: bold;
-            font-size: 1.5vh;
-            line-height:1.5vh;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
-            flex: 0 0 auto;
-         }
-         h1 {
-            color: var(--text);
-            font-size: clamp(1.75rem, 5vw, 3.5rem);
-            line-height: 1.1;
-            margin-top: 0;
-         }
+    pre {
+      position: absolute;
+      top: 2vmin;
+      right: 4vw;
+      z-index: -1;
+      margin: 0;
+      color: #1f2128;
+      opacity: 0.3;
+      font-size: 3.2vmin;
+      line-height: 1.1;
+    }
 
-         p {
-            color: var(--tornado);
-            font-size: clamp(1rem, 1.6vw, 1.35rem);
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
-         }
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 9vw, 6rem);
+      font-weight: normal;
+      line-height: 1;
+    }
 
-         a {
-            color: var(--wind);
-         }
-
-         .container {
-            display: flex;
-            align-items: center;
-            gap: 2rem;
-            min-height: 100dvh;
-            padding: 1.5rem;
-         }
-
-         .tornado {
-            line-height: 0.95;
-            margin: 0;
-         }
-
-         .content {
-            flex: 1;
-            text-align: left;
-         }
-         
-         @media (max-width: 700px) {
-            .container {
-               flex-direction: column;
-               align-items: center;
-            }
-            .tornado {
-               font-size: calc(90vw / (72 * 0.6));
-            }
-         }
-
-		</style>
-	</head>
-	<body>
-      <div class="container">
-         <pre class="tornado">
-			                       .          .         .        .
-            _.-~~-._       _.-~~~~~~-._         _.-~~-._
-       _.-~~        ~~---~~            ~~---~~~~        ~~--._
-   _.-~      .--~~--.       _..---.._        .--~~--.         ~-._
-.-~     _.-~~        ~~---~~         ~~---~~~        ~~--._       ~-.
-    _.-~    _..---.._        _..---.._        _..---.._    ~-._
-~~~~    _.-~         ~-.__.-~         ~-.__.-~         ~-._    ~~~~
-   _.-~~                                                   ~~--._
-.-~       ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,         ~-.
-  _.-~:::::::::::::::::::::::::::::::::::::::::::::::::::::~~-._
-~~     .,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.        ~~
-  ~--:::::::::::::::::::::::::::::::::::::::::::::::::::::--~~
-      ~--._                                         _..--~
-   .       ~~--:::::::::::::::::::::::::::::::::--~~       .
-        _.-~~       ~~~~~~~~~~~~~~~~~~~~~~~        ~~--._
-  *  .-~     ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,     ~-.
-      ~-:::::::::::::::::::::::::::::::::::::::::::::::-~
-         ~~--..________________________________..--~~
-      .-~~      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~--.
-       ~--:::::::::::::::::::::::::::::::::::::::::--~
-           ~~--..___________________________..--~~
-          .-~~    ,,,,,,,,,,,,,,,,,,,,,,,,,     ~~--.
-    .      ~-:::::::::::::::::::::::::::::::::::::-~    *
-               ~~--..____________________..--~~
-            .-~~     ~~~~~~~~~~~~~~~~~~~~    ~~--.
-             ~--::::::::::::::::::::::::::::::--~
-                 ~~--..______________..--~~
-                .-~   ,,,,,,,,,,,,,,,,   ~-.
-                 ~-::::::::::::::::::::::-~
-                    ~~--..________..--~~          .
-          *          .-~  ~~~~~~~~~  ~-.
-                      ~-::::::::::::::-~
-                        ~~--......--~~
-                       .-~ ,,,,,,,, ~-.
-                        ~-::::::::::-~       /
-              /           ~~--..--~~        /     *
-     .       /             .-~~~~-.        /
-                           ~-::::-~
-           *                ~-::-~          .
-                 .           ~::~
-                             ~::~       *
-                   /         ~::~               .
-                  /         ~::~~
-                 .         ~::~~       /            *
-                          ~::~~       /
-                *        ~::~~                 .
-         .              ~::~~
-                       ~::~~       *
-                      ~::~~               .
-                     ~:::~       .
-       .            ~::::~                            .
-                  .~::::::~.
-      *        .-~::::::::::~-.       *
-          _..-~::::::::::::::::~-.._          .
-      .-~~::::::::::::::::::::::::::~~-.
-   .-~   .  .   *    .    *    .   .    ~-.
- ~~   *   .    ,     .   ,      .    *    ~~
-     .    ~~~    .  *    .   .    ~~~
-  .     *     .    ~~~~~     .      *     .
-     ~~~~   .    .       .      ~~~~
-___..________.._________..__________..______________
-  .       .        .        .       .        .
-____________________________________________________
-		   </pre>
-
-         <div class="content">
-            <h1>tornado.tel</h1>
-            <p>contact <a>at</a> tornado <a>dot</a> tel</p>
-         </div>
-      </div>
-	</body>
+    p {
+      margin: 1rem 0 0;
+      font-size: 1.25rem;
+      color: #4a3d2a;
+    }
+  </style>
+</head>
+<body>
+<pre aria-hidden="true">
+     _.-~~-._    _.-~~~~~~-._    _.-~~-._
+.-~~        ~~--~~          ~~--~~        ~~-.
+(    ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,    )
+ ~-::::::::::::::::::::::::::::::::::::::::-~
+  ~~--..______________________________..--~~
+     .-~  ,,,,,,,,,,,,,,,,,,,,,,,,,,  ~-.
+      ~-::::::::::::::::::::::::::::::-~
+        ~~--..__________________..--~~
+         .-~ ,,,,,,,,,,,,,,,,,,,, ~-.
+          ~-::::::::::::::::::::::-~
+           ~~--..____________..--~~
+            .-~ ,,,,,,,,,,,,,, ~-.
+             ~-::::::::::::::::-~
+              ~~--..______..--~~
+               .-~ ,,,,,,,, ~-.
+                ~-::::::::::-~
+                 ~~--....--~~
+                  ~-::::::-~
+                   ~-::::-~
+                    ~-::-~
+                     ~::~
+                     ~::~
+                    ~::~
+                  ~::~
+                ~:::~        .
+           .  _.~::::~._    *
+      *   ~~  ~~~~~~~~~~  ~~~   ,
+</pre>
+  <h1>tornado.tel</h1>
+  <p>contact <em>at</em> tornado <em>dot</em> tel</p>
+</body>
 </html>
